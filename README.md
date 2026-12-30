@@ -1,0 +1,1 @@
+# RFM-Musteri-Segmentasyonu
